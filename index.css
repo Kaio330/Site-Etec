@@ -1,0 +1,461 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    outline: none;
+    font-family: 'Inter', sans-serif;
+}
+body {
+    background-color:#B20000;
+}
+section, 
+footer{
+    padding: 54px 0;
+}
+h3 {
+    font-size: 50px;
+}
+p{
+    color: #ffffff9c
+}
+.container{
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 5%;
+}
+.btn{
+    background-color: rgb(211, 70, 34);
+    color: white;
+    padding: 15px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    display: inline-block;
+    transition: 0.1s;
+}
+.btn.animate-bnt{
+    animation: animate-outline 1s ease-out infinite;
+}
+.btn:hover{
+    background-color: rgb(155, 58, 34);
+}
+@keyframes animate-outline{
+    from{
+        outline: 0px solid rgba(250, 120, 120, 0.849);
+    }
+    to{
+        outline: 15px solid rgba(161, 112, 112, 0.795) ; 
+    }
+}
+header{
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 30px;
+}
+nav ul{
+    display: flex;
+    align-items: center;
+}
+nav ul a{
+    color: white;
+    margin: 0 25px;
+    text-transform: uppercase;
+    font-size: 14px;
+    display: block;
+ 
+}
+nav ul a:not(.btn)::after{
+     content: "";
+    background-color:  rgb(211, 70, 34); 
+    height: 3px;
+    width: 0%;
+    display: block;
+    transition: 0.3s;
+    margin: 0 auto;
+}
+nav ul a:hover::after{
+    width: 100%;
+}
+/*menu mobile*/
+nav .menu-icon{
+    cursor: pointer;
+    font-size: 25px;
+    color: white;
+    display: none;
+
+}
+nav .close-icon{
+    display: none;
+    font-size: 25px;
+    color: white;
+    margin-top: 21px;
+}
+.banner{
+    display: flex;
+    justify-content: center;
+}
+.banner .banner-text{
+    margin: 150px;
+    text-align: center;
+    padding: 0 90px;
+}
+.banner .banner-text h1{
+    font-size: 96px;
+    color: white;
+}
+.banner .banner-text p{
+    font-size: 30px;
+    color: white;
+    font-weight: 20px;
+    margin: 18px 0;
+}
+/*faca-mais*/
+.faca-mais .container{
+    display: flex;
+    align-items: center;
+}
+.faca-mais .faca-mais-text{
+    width: 50%;
+    padding: 0 40px;
+}
+.faca-mais .faca-mais-text h3{
+    font-size: 56px;
+}
+.faca-mais .faca-mais-text p{
+    margin: 5px 0 10px 0;
+}
+.faca-mais .faca-mais-img{
+    width: 50%;
+}
+.faca-mais .faca-mais-img img{
+    border-radius: 10px;
+    width: 100%;
+}
+/*depoimentos*/
+.depoimentos h3{
+    text-align: center;
+}
+.depoimentos p{
+    margin-bottom: 20px;
+    text-align: center;
+}
+.cards{
+    display: inline-flex;
+    justify-content: center;
+     flex-wrap: wrap;
+}
+.depoimentos .cards-item{
+    background-color:  rgba(250, 120, 120, 0.849);
+    margin: 15px;
+     border-radius: 14px;
+     text-align: center;
+     width: 350px;
+     transition: 0.3s;
+}
+.depoimentos .cards-item img{
+    border-radius: 100%;
+    width: 80px;
+    display: block;
+    margin: 10px auto;
+}
+.depoimentos .cards-item .nome-user{
+    font-weight: 600;
+    font-size: 20px;
+    margin-bottom: 15px;
+    transition: 0.1s;
+}
+.depoimentos .cards-item .depoimento-user{
+    font-size: 15px;
+    padding: 0 15px;
+    transition: 0.1s;
+}
+.depoimentos .cards-item:hover{
+    background-color:rgb(151, 67, 46); 
+    margin-top:  -5px;
+}
+.depoimentos .cards-item:hover .nome-user{
+    color: white;
+}
+.depoimentos .cards-item:hover .depoimento-user{
+    color: white;
+}
+.redes-socias{
+    display: flex;
+    column-gap: 25px;
+}
+.icon{
+    display: flex;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    outline: 2px solid #fff;
+    transition-property: 
+        outline- offset, 
+        outline-color, background-color;
+        transition: 0.25s;
+}
+
+
+/* parceiros */
+.parceiros h3,
+.parceiros p{
+    text-align: center;
+}
+.parceiros .container div{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.footer {
+    background-color: #273336;
+    text-align: center;
+}
+.footer i{
+    color: #273336;
+    font-size: 19px;
+    background-color: white;
+    padding: 10px;
+    margin: 3px;
+    border-radius: 10px;
+}
+.footer p{
+    margin-top: 10px;
+    color: white;
+}
+/*pagina sobre*/
+.sobre .container{
+    display: flex;
+   align-items: center;
+   justify-content: space-between; 
+}
+.sobre .sobre-text{
+    width: 50%;
+    padding: 0%;
+}
+.sobre .sobre-text p{
+    margin: 18px 0;
+    color: #000000a6;
+}
+.sobre .sobre-img{
+    width: 50%;
+
+}
+.sobre .sobre-img img{
+    width: 100%;
+    border-radius: 10px;
+}
+/*fim pagina sobre*/
+/* pagina cursos */
+.cursos h3{
+    text-align: center;
+}
+.cursos .container > p{
+    text-align: center;
+}
+.cursos .rows-cards{
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+.cursos .rows-cards-item{
+    background-color: #273336;
+    width: 350px;
+    padding: 20px;
+    border-radius: 14px;
+    margin: 20px;
+    transition: 0.3s;
+}
+.cursos .rows-cards-item:hover{
+        background-color: #343e41;
+}
+.cursos .rows-cards-item i{
+    background-color: #B20000;
+    padding: 25px;
+    margin-top: 5px;
+    border-radius: 5px;
+}
+.cursos .rows-cards-item:hover p{
+    color: white;
+}
+.cursos .rows-cards-item p.nome-curso{
+    margin: 5px;
+    transition: 0.3s;
+}
+.cursos .rows-cards-item p.descricao-curso{
+    margin: 5px;
+    transition: 0.3s;
+}
+/* fim pagina cursos */
+/* pagina contato */
+.contato-info{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 50px;
+}
+.contato-info .left-side{
+    width: 50%;
+    padding: 30px;
+    background-color: #273336;
+    border-radius: 14px;
+    margin-right: 50px;
+    height: fit-content;
+}
+.contato-info .left-side div{
+    display: flex;
+    margin-bottom: 10px;
+}
+.contato-info .left-side div i{
+    font-size: 24px;
+    margin-right: 20px;
+    color: white;
+}
+.contato-info .left-side p{
+    font-size: 17px;
+    color: white;
+}
+.contato-info .right-side{
+    width: 50%;
+}
+.contato-info .right-side input{
+    display: block;
+    width: 100%;
+    margin-bottom: 10px;
+    height: 47px;
+    padding: 15px;
+    border-radius: 9px;
+    transition: 0.3s;
+    border: 1px solid #fff;
+    color: #212121;
+    font-weight: lighter;
+}
+.contato-info .right-side input:focus,
+.contato-info .right-side textarea:focus{
+    border-color:  #273336; 
+}
+.contato-info .right-side textarea{
+    border: 1px solid #f1f1f1;
+    color: #212121;
+    border-radius: 9px;
+    margin-bottom:10px;
+    padding: 15px;
+    width: 100%;
+    transition: 0.3s;
+    resize: none;
+}
+.contato-info .right-side button{
+    border: none;
+}
+/* fim pagina contato */
+@media(max-width: 830px){
+    .parceiros div img{
+        width: 250px;
+    }
+       .dados div img{
+        width: 250px;
+    }
+    .ul {
+        position: fixed;
+        top: 0;
+        left: 0;
+        background-color: #273336;
+        width: 100%;
+        height: 100%;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        clip-path: circle( 0% at 100% 0);
+        transition: 0.7s;
+    }
+
+    .ul.open{
+        clip-path: circle(141.4% at 100% 0);
+    }
+    .ul a{
+        margin: 10px 0;
+        font-size: 16px;
+    }
+     nav .menu-icon{
+        display: block;
+     }
+     nav .close-icon{
+        display: block;
+        position: absolute;
+        top: 46px;
+        right: 28px;
+         }
+        .faca-mais .faca-mais-text{
+            margin-top: 10px;
+            padding: 0 20px;
+            order: 1;
+        }
+        .faca-mais .container{
+            flex-direction: column;
+        }
+        .faca-mais .faca-mais-text h3{
+            font-size: 48px;
+        }
+        .faca-mais .faca-mais-text,
+        .faca-mais .faca-mais-img{
+            width: 100%;
+        }
+        .banner .banner-text{
+            padding: 0;
+            margin: 80px;
+        }
+        .banner .banner-text h1{
+            font-size: 80px;
+
+        }
+        .banner .banner-text p{
+            font-size: 15px;
+     }
+     .depoimentos .cards-item{
+        width: 100%;
+     }
+     .sobre .container{
+        flex-direction: column-reverse;
+     }
+     .sobre .sobre-img{
+        width: 100%;
+     }
+     .sobre .sobre-text{
+        margin-top: 40px;
+     }
+     .contato .contato-info{
+        flex-direction: column-reverse;
+    }
+    .contato-info .right-side,
+    .contato-info .left-side{
+        width: 100%;
+    }
+    .contato-info .right-side{
+        margin-top: 80px;
+    }
+     }
+     @media(max-width:500px){
+        .banner .banner-text h1{
+            font-size: 50px;
+        }
+        .faca-mais .faca-mais-text h3{
+            font-size: 40px;
+        }
+     }
+
+.dados .container div{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.dados {
+    background-color: #273336;
+    margin: -30px;
+}
